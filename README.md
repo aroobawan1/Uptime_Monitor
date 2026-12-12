@@ -31,7 +31,7 @@ The application uses AWS Lambda to perform website availability checks, API Gate
 ![Login](screenshots/MainPage.png)
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashoard.png)
 
 ## Getting Started
 
