@@ -1,0 +1,38 @@
+.background-container{
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #becdda;
+  background-image: url("/icons/dashboardImage.png");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.btn {
+  background-color: hsl(238, 45%, 24%);
+  border: none;
+  color: white;
+  padding: 10px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 10%;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.btn2 {
+  background-color: hsl(238, 45%, 24%);
+  border: none;
+  color: white;
+  padding: 10px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 10%;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
