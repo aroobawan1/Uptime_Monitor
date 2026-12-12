@@ -1,0 +1,49 @@
+.background {
+	 background-color: #d9e2eb;
+     width: 100vw;
+     height: 100vh;
+     left: 0;
+     position: absolute;
+     top:0;
+}
+
+.login-container {
+     background-color: #c3d0e0;
+     position: absolute;
+
+     width: 30vw;
+     height: 60vh;
+     justify-content: center;
+     display: flex;
+
+     align-items: center;
+
+     left: 50%;
+     top:60%;
+     border-radius: 10px;
+     transform: translate(-50%,-50%);   
+}
+
+.login-font{
+     font-size: 40px;
+     font-family: "Times New Roman", serif;
+     font-weight: bold;
+     position: absolute;
+     transform: translate(-120%, -250%);
+}
+
+.text-bar-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+}
+
+.text-bar-input {
+      width: 200px;
+      height: 30px;
+      border-radius: 5px;
+      border: none;
+      background-color: rgb(234, 236, 237);
+      font-size: 17px;
+}
